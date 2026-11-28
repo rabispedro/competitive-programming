@@ -1,17 +1,31 @@
 #include<bits/stdc++.h>
-#define fastio ios_base::sync_with_stdio(false), cin.tie(0), cout.tie(0)
-#define debug(x) cout << #x << "= '" << x << "'\n"
+
+#define FASTIO ios_base::sync_with_stdio(false), cin.tie(0), cout.tie(0)
+#define DEBUG(x) cout << #x << ": '" << x << "'\n"
+#define REP(i, a, b) for(int i=a; i<=b; i++)
+#define ENDL "\n"
 
 using namespace std;
 
-typedef long long int lli;
+typedef long long ll;
+typedef vector<int> vi;
+typedef pair<int, int> ii;
+typedef vector<ii> vii;
+typedef vector<vii> vvii;
+
+const int POS_INF = 1e9;
+const int POS_LLINF = 4e18;
+const int NEG_INF = -1e9;
+const int MOD = 1e9+7;
+
+int v, t;
 
 int main () {
-	fastio;
+	FASTIO;
 
-	lli v,t;
-	while(scanf("%lld %lld", &v, &t) != EOF )
-		printf("%lli\n", (v * t * 2));
+	while((cin >> v >> t)) {
+		cout << (2*v*t) << ENDL;
+	}
 
 	return 0;
 }
