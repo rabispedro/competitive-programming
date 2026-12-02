@@ -1,31 +1,42 @@
 #include<bits/stdc++.h>
-#define fastio ios_base::sync_with_stdio(false), cin.tie(0), cout.tie(0)
-#define debug(x) cout << #x << "= '" << x << "'\n"
+#include <cmath>
+
+#define FASTIO ios_base::sync_with_stdio(false), cin.tie(0), cout.tie(0)
+#define DEBUG(x) cout << #x << ": '" << x << "'\n"
+#define REP(i, a, b) for(int i=(int)a; i<=(int)b; i++)
+#define IREP(i, a, b) for(int i=(int)a; i>=(int)b; i--)
+#define ENDL "\n"
 
 using namespace std;
 
-typedef long long int lli;
+typedef long long ll;
+typedef pair<int, int> ii;
+typedef vector<int> vi;
+typedef vector<ii> vii;
+typedef vector<vi> vvi;
+typedef vector<vii> vvii;
+
+const int POS_INF = 1e9;
+const int NEG_INF = -1e9;
+const ll POS_LLINF = 4e18;
+const ll NEG_LLINF = -4e18;
+const double ERR = 1e-9;
+const int MOD = 1e9+7;
+const ll LLMOD = 1e18;
+
+int t;
+ll n;
 
 int main () {
-	fastio;
+	FASTIO;
 
-	int n;
-	cin >> n;
-
-	while(n--) {
-		lli w;
-		cin >> w;
-
-		int cont = 0;
-		for(int i=1; w > 0; i++) {
-			w -= i;
-			if (w >= 0)
-				cont++;
-		}
-
-		cout << cont << "\n";
+	cin >> t;
+	while(t--) {
+		cin >> n;
+		
+		ll h = ((n % LLMOD) * 8 + 1);
+		cout << ll(((sqrt(h)-1) / ll(2))) % LLMOD << ENDL;
 	}
 
 	return 0;
 }
-
